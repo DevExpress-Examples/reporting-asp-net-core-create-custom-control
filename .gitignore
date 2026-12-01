@@ -14,3 +14,13 @@ package-lock.json
 **/wwwroot/js/site.thirdparty.bundle.js
 **/wwwroot/js/numeric-label.js
 **/wwwroot/js/tslib.js
+
+# Local npm settings, lock file, backups, generated bundles
+.npmrc
+package-lock.json
+*.bak
+**/wwwroot/css/ace/
+[Bb]in/
+[Oo]bj/
+node_modules/
+**/wwwroot/css/icons/
